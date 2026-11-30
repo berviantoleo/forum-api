@@ -1215,10 +1215,10 @@
   resolved "https://registry.yarnpkg.com/@hapi/formula/-/formula-3.0.2.tgz#81b538060ee079481c906f599906d163c4badeaf"
   integrity sha512-hY5YPNXzw1He7s0iqkRQi+uMGh383CGdyyIGYtB+W5N3KHPXoqychklvHhKCC9M3Xtv0OCs/IHw+r4dcHtBYWw==
 
-"@hapi/hapi@^21.4.13":
-  version "21.4.13"
-  resolved "https://registry.yarnpkg.com/@hapi/hapi/-/hapi-21.4.13.tgz#a03e4c5a56b9a61ccce6412680557183b37c022d"
-  integrity sha512-eupLASu8jIrFvo8yu+xK/C5v2kydqK7v43XIfBtFW4NrJKylud0sEhESoq7oYRe1uxOIiowJAz6mVYmCxC2w1g==
+"@hapi/hapi@^21.4.14":
+  version "21.4.14"
+  resolved "https://registry.yarnpkg.com/@hapi/hapi/-/hapi-21.4.14.tgz#1cbbbe9990a6d7181cc328c10996487fa481f464"
+  integrity sha512-WgyH9PJZwjcliYEton3ci6/8poAk54v1gW5sPKkDAlp8/EXo+lisaKw0V8XreZG7PbhfdRSh+eCqIjsEpWi5aQ==
   dependencies:
     "@hapi/accept" "^6.0.3"
     "@hapi/ammo" "^6.0.2"
@@ -1233,8 +1233,8 @@
     "@hapi/podium" "^5.0.2"
     "@hapi/shot" "^6.0.3"
     "@hapi/somever" "^4.1.1"
-    "@hapi/statehood" "^8.2.1"
-    "@hapi/subtext" "^8.1.5"
+    "@hapi/statehood" "^8.2.3"
+    "@hapi/subtext" "^8.1.6"
     "@hapi/teamwork" "^6.0.1"
     "@hapi/topo" "^6.0.2"
     "@hapi/validate" "^2.0.1"
@@ -1342,10 +1342,10 @@
     "@hapi/bounce" "^3.0.1"
     "@hapi/hoek" "^11.0.2"
 
-"@hapi/statehood@^8.2.1":
-  version "8.2.1"
-  resolved "https://registry.yarnpkg.com/@hapi/statehood/-/statehood-8.2.1.tgz#4435f11f78873f07aa7422a95386ae9802a914e1"
-  integrity sha512-xf72TG/QINW26jUu+uL5H+crE1o8GplIgfPWwPZhnAGJzetIVAQEQYvzq+C0aEVHg5/lMMtQ+L9UryuSa5Yjkg==
+"@hapi/statehood@^8.2.3":
+  version "8.2.3"
+  resolved "https://registry.yarnpkg.com/@hapi/statehood/-/statehood-8.2.3.tgz#111b204a92a7f24957a83b933752c13aff21e020"
+  integrity sha512-vJ0QxwN6lPwvQEbSh4dVvh8AKdhDWqZtCUdulYSyP8kVi4m7f3keeCLPxaq5SFvO+znUbafYgifLjozAnceX1w==
   dependencies:
     "@hapi/boom" "^10.0.1"
     "@hapi/bounce" "^3.0.1"
@@ -1355,10 +1355,10 @@
     "@hapi/iron" "^7.0.1"
     "@hapi/validate" "^2.0.1"
 
-"@hapi/subtext@^8.1.5":
-  version "8.1.5"
-  resolved "https://registry.yarnpkg.com/@hapi/subtext/-/subtext-8.1.5.tgz#2491d6874c50b3bd5ce505c128fb752fe971b711"
-  integrity sha512-VSoL75dYqMfs2URprWPu9RXdL/+c5pZ5L0siSa3ZKg0VQKGQn2Yncd05Jl/154VvVYO/ymrOW3TR/a9psp1+kA==
+"@hapi/subtext@^8.1.6":
+  version "8.1.6"
+  resolved "https://registry.yarnpkg.com/@hapi/subtext/-/subtext-8.1.6.tgz#d05b396adcacd5fbea9114efc2cbdae700a5eaed"
+  integrity sha512-ABkBx4/6BLv17VMtTijk2WqpioyM2gfJwxia4rucjPIMnk1x+GzREOL6HdlFPCNO62p7x03bDgrkLJytCAd6wQ==
   dependencies:
     "@hapi/boom" "^10.0.1"
     "@hapi/bourne" "^3.0.0"
