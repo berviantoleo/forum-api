@@ -1140,6 +1140,13 @@
   dependencies:
     "@hapi/boom" "^10.0.0"
 
+"@hapi/content@^6.0.4":
+  version "6.0.4"
+  resolved "https://registry.yarnpkg.com/@hapi/content/-/content-6.0.4.tgz#b48e78f04a1f27a02cd651fa7aadb9f63d3863ee"
+  integrity sha512-fQVQYBxch188bJ+be6MNfHpvy/ItnVVb5CsBdRWZ1m9V3ONinwsEUnaDP5qCevH2oLEUfrdZOVv7SKahR7vzJw==
+  dependencies:
+    "@hapi/boom" "^10.0.0"
+
 "@hapi/cryptiles@^6.0.1", "@hapi/cryptiles@^6.0.3":
   version "6.0.3"
   resolved "https://registry.yarnpkg.com/@hapi/cryptiles/-/cryptiles-6.0.3.tgz#68acfef8cbe64293c6bf07734b2bb17287a546e0"
@@ -1147,20 +1154,20 @@
   dependencies:
     "@hapi/boom" "^10.0.1"
 
-"@hapi/file@^3.0.0":
-  version "3.0.0"
-  resolved "https://registry.yarnpkg.com/@hapi/file/-/file-3.0.0.tgz#f1fd824493ac89a6fceaf89c824afc5ae2121c09"
-  integrity sha512-w+lKW+yRrLhJu620jT3y+5g2mHqnKfepreykvdOcl9/6up8GrQQn+l3FRTsjHTKbkbfQFkuksHpdv2EcpKcJ4Q==
+"@hapi/file@^3.0.1":
+  version "3.0.1"
+  resolved "https://registry.yarnpkg.com/@hapi/file/-/file-3.0.1.tgz#a508b7317c7ab401e20f4b1b8d6b4277eea7b5f0"
+  integrity sha512-/zR5VnKU1MJ/8ZE+eTXsIfArZLdFSiMt5AMnhS/fPf9fyivaU6E/QZlLj9/0udOpGRclHBY/SX2SOoXOnvcDsw==
 
 "@hapi/formula@^3.0.2":
   version "3.0.2"
   resolved "https://registry.yarnpkg.com/@hapi/formula/-/formula-3.0.2.tgz#81b538060ee079481c906f599906d163c4badeaf"
   integrity sha512-hY5YPNXzw1He7s0iqkRQi+uMGh383CGdyyIGYtB+W5N3KHPXoqychklvHhKCC9M3Xtv0OCs/IHw+r4dcHtBYWw==
 
-"@hapi/hapi@^21.4.14":
-  version "21.4.14"
-  resolved "https://registry.yarnpkg.com/@hapi/hapi/-/hapi-21.4.14.tgz#1cbbbe9990a6d7181cc328c10996487fa481f464"
-  integrity sha512-WgyH9PJZwjcliYEton3ci6/8poAk54v1gW5sPKkDAlp8/EXo+lisaKw0V8XreZG7PbhfdRSh+eCqIjsEpWi5aQ==
+"@hapi/hapi@^21.4.15":
+  version "21.4.15"
+  resolved "https://registry.yarnpkg.com/@hapi/hapi/-/hapi-21.4.15.tgz#0b4c41410780681b9a995340e8e0fc1718310a7c"
+  integrity sha512-Le6VogPF9s+9iSzGYIiWWYoYvkolnJyNQzt+WGILF6iQXRN7/BlVidLRUJZvywNoe7URLpPqd7+8va0Y0qKyEg==
   dependencies:
     "@hapi/accept" "^6.0.3"
     "@hapi/ammo" "^6.0.2"
@@ -1170,13 +1177,13 @@
     "@hapi/catbox" "^12.1.1"
     "@hapi/catbox-memory" "^6.0.2"
     "@hapi/heavy" "^8.0.1"
-    "@hapi/hoek" "^11.0.7"
+    "@hapi/hoek" "^11.0.8"
     "@hapi/mimos" "^7.0.1"
     "@hapi/podium" "^5.0.2"
     "@hapi/shot" "^6.0.3"
     "@hapi/somever" "^4.1.1"
     "@hapi/statehood" "^8.2.3"
-    "@hapi/subtext" "^8.1.6"
+    "@hapi/subtext" "^8.1.7"
     "@hapi/teamwork" "^6.0.1"
     "@hapi/topo" "^6.0.2"
     "@hapi/validate" "^2.0.1"
@@ -1195,10 +1202,10 @@
   resolved "https://registry.yarnpkg.com/@hapi/hoek/-/hoek-10.0.1.tgz#ee9da297fabc557e1c040a0f44ee89c266ccc306"
   integrity sha512-CvlW7jmOhWzuqOqiJQ3rQVLMcREh0eel4IBnxDx2FAcK8g7qoJRQK4L1CPBASoCY6y8e6zuCy3f2g+HWdkzcMw==
 
-"@hapi/hoek@^11.0.2", "@hapi/hoek@^11.0.7":
-  version "11.0.7"
-  resolved "https://registry.yarnpkg.com/@hapi/hoek/-/hoek-11.0.7.tgz#56a920793e0a42d10e530da9a64cc0d3919c4002"
-  integrity sha512-HV5undWkKzcB4RZUusqOpcgxOaq6VOAH7zhhIr2g3G8NF/MlFO75SjOr2NfuSx0Mh40+1FqCkagKLJRykUWoFQ==
+"@hapi/hoek@^11.0.2", "@hapi/hoek@^11.0.7", "@hapi/hoek@^11.0.8":
+  version "11.0.8"
+  resolved "https://registry.yarnpkg.com/@hapi/hoek/-/hoek-11.0.8.tgz#64ad8f5f33c9fcb2610e3fc703df5b802910b437"
+  integrity sha512-DVGVxcmIa9wtnuFU7MwD+Z5tFvG0R7PWzgsq5D3N6GZmHZBY06QxNJfwlBZHKiKYDUbeSi4ixAc9kTS5D8ODwA==
 
 "@hapi/iron@^7.0.1":
   version "7.0.1"
@@ -1243,10 +1250,10 @@
     "@hapi/hoek" "^11.0.2"
     "@hapi/vise" "^5.0.1"
 
-"@hapi/pez@^6.1.2":
-  version "6.1.2"
-  resolved "https://registry.yarnpkg.com/@hapi/pez/-/pez-6.1.2.tgz#f8a086dce7f809e476738cadd394ae70d9a1acae"
-  integrity sha512-JvfdAw+9iVzS9VYRimi9BIvmSUZPrdgtJ/devt2XujwD67MmW5KJPNJQ+F20uZfHj3cUsva8u1khscI376zDZA==
+"@hapi/pez@^6.1.4":
+  version "6.1.4"
+  resolved "https://registry.yarnpkg.com/@hapi/pez/-/pez-6.1.4.tgz#f8a0b01986cb45759655d85e56217f2b12e4ad1c"
+  integrity sha512-VH7syT14DLeqtgjevCvvZiL26DL0EY1UNO0BCpHH9cF0G5iisf7JqjD3KiNIkxKHtv5epo0l91+GsRKjfT1ENA==
   dependencies:
     "@hapi/b64" "^6.0.1"
     "@hapi/boom" "^10.0.1"
@@ -1297,18 +1304,18 @@
     "@hapi/iron" "^7.0.1"
     "@hapi/validate" "^2.0.1"
 
-"@hapi/subtext@^8.1.6":
-  version "8.1.6"
-  resolved "https://registry.yarnpkg.com/@hapi/subtext/-/subtext-8.1.6.tgz#d05b396adcacd5fbea9114efc2cbdae700a5eaed"
-  integrity sha512-ABkBx4/6BLv17VMtTijk2WqpioyM2gfJwxia4rucjPIMnk1x+GzREOL6HdlFPCNO62p7x03bDgrkLJytCAd6wQ==
+"@hapi/subtext@^8.1.7":
+  version "8.1.7"
+  resolved "https://registry.yarnpkg.com/@hapi/subtext/-/subtext-8.1.7.tgz#ac8fd4362a749dfe85e586aa7207f3b6e58c61b8"
+  integrity sha512-0kt6BjNFf808LurRe9Bhk5uTTeXo5Npdo+MLQjugYMORtI0ba0MT50saKiOETE2RKmR/r0p9x89qvmpfrOUPWQ==
   dependencies:
     "@hapi/boom" "^10.0.1"
     "@hapi/bourne" "^3.0.0"
-    "@hapi/content" "^6.0.3"
-    "@hapi/file" "^3.0.0"
-    "@hapi/hoek" "^11.0.7"
-    "@hapi/pez" "^6.1.2"
-    "@hapi/wreck" "^18.1.3"
+    "@hapi/content" "^6.0.4"
+    "@hapi/file" "^3.0.1"
+    "@hapi/hoek" "^11.0.8"
+    "@hapi/pez" "^6.1.4"
+    "@hapi/wreck" "^18.1.4"
 
 "@hapi/teamwork@^6.0.0", "@hapi/teamwork@^6.0.1":
   version "6.0.1"
@@ -1342,7 +1349,7 @@
   dependencies:
     "@hapi/hoek" "^11.0.2"
 
-"@hapi/wreck@^18.1.2", "@hapi/wreck@^18.1.3":
+"@hapi/wreck@^18.1.2":
   version "18.1.3"
   resolved "https://registry.yarnpkg.com/@hapi/wreck/-/wreck-18.1.3.tgz#383450763a2fae7cc71cdb8f1cc5509575b6221e"
   integrity sha512-PZ1FQpk5DWbEFFYiHu/kCkWeSHwUhAxDSUdv6Zsp1qi2coUP22cnYQlp647KCSsCc4uFB4LOTsHo9f5k7vgtHg==
@@ -1350,6 +1357,15 @@
     "@hapi/boom" "^10.0.1"
     "@hapi/bourne" "^3.0.0"
     "@hapi/hoek" "^11.0.2"
+
+"@hapi/wreck@^18.1.4":
+  version "18.1.4"
+  resolved "https://registry.yarnpkg.com/@hapi/wreck/-/wreck-18.1.4.tgz#2e4fbd7c422b19e0be5234ded157e8261895de2d"
+  integrity sha512-tfX48iuvpFwJ24D0b2n9FCsH3u/M2dY4oQmzTiptaTwN6a2nKAo0w7R2JC/T1muHGjSQQt/E2Sx6yi/Q+FCZ5g==
+  dependencies:
+    "@hapi/boom" "^10.0.1"
+    "@hapi/bourne" "^3.0.0"
+    "@hapi/hoek" "^11.0.8"
 
 "@humanfs/core@^0.19.2":
   version "0.19.2"
